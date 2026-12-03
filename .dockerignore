@@ -1,0 +1,7 @@
+.git
+.gitignore
+README*
+*.docx
+*.pdf
+screenshots/
+records/
